@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@source "../**/*.{js,ts,jsx,tsx,mdx}";
+
+
+:root {
+  color-scheme: light !important;
+}
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: white !important;
+  color: black !important;
+}
+
+
+body {
+  pointer-events: auto !important;
+}
+
+
+nextjs-portal, 
+[data-nextjs-dialog-overlay], 
+#__next-prerender-indicator {
+  display: none !important;
+  pointer-events: none !important;
+}
